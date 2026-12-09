@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Waasila%20Asif&animation=fadeIn&type=waving&color=gradient&height=200&fontAlign=50&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?text=Waasila%20Asif&animation=fadeIn&type=waving&color=gradient&height=200&fontAlign=50&fontAlignY=35"/>
 </p>
 
 <p align="center">
-CS undergrad @ NUST SEECS — building toward systems security & low-level engineering
+CS undergrad @ NUST SEECS · Tech Lead @ GDGoC NUST — building toward systems security & low-level engineering
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/waasila-asif-a82459328/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" height="28" width="28" alt="linkedin"/></a>
-  <a href="https://medium.com/@wasif.bscs24seecs"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" height="28" width="28" alt="medium"/></a>
+<a href="https://www.linkedin.com/in/waasila-asif-a82459328/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" height="28" width="28" alt="linkedin"/></a>
+<a href="https://medium.com/@wasif.bscs24seecs"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" height="28" width="28" alt="medium"/></a>
 </p>
 
 ---
@@ -17,11 +17,15 @@ CS undergrad @ NUST SEECS — building toward systems security & low-level engin
 about_me:
   focus: understanding what's under the abstraction — schedulers, binaries, packets
   currently:
-    - writing my own library to ease ELF for beginners
-    - pwn.college (Linux Luminarium)
-    - building pyelf-teach
+    - undergrad research in wireless comms — encryption & ML for non-terrestrial networks (NTNs)
+    - co-writing a paper on evasive malware drift (EMBER2024)
+    - contributing to Rizin & OWASP Juice Shop
+    - building pyelf-teach, an ELF library for beginners
+    - pwn.college (Linux Luminarium) + binary exploitation
+    - running Learn Your Own X for GDGoC NUST
     - writing CTF writeups
     - getting into electronics
+  last_ctf: CyberStrike @ NaSCon '26 — 4 of my team's 8 flags (web + rev)
   reading: LOTR (series), Orbiting Jupiter (standalone), dystopian fantasy (genre)
 ```
 
@@ -39,32 +43,48 @@ about_me:
 <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/claude.svg" alt="claude" width="40" height="40"/>
 </p>
 
+### Open source
+
+- [pwntools #2768](https://github.com/Gallopsled/pwntools/pull/2768) (merged) — documented a macOS Homebrew install workaround for the CTF/exploit-dev library
+
 ### Selected work
 
-- [RentScape](https://github.com/WaasilaAsif/RentScape) — full-stack rental platform, tech lead on auth (Supabase Auth + RLS) and PostGIS geospatial search, 20+ REST endpoints
-- [Cross-OS-Cpp-Shell](https://github.com/WaasilaAsif/Cross-OS-Cpp-Shell) — Unix-style shell in C++, built independently with custom builtins and dual Windows/Unix process creation
+**Systems & security**
+- [Cross-OS-Cpp-Shell](https://github.com/WaasilaAsif/Cross-OS-Cpp-Shell) — Unix-style shell in C++ with custom builtins and dual Windows/Unix process creation
+- [pyelf-teach](https://github.com/WaasilaAsif/pyelf-teach) — teaching-first Python library for inspecting ELF binaries (WIP, heading to PyPI)
+- [IS_IDPS](https://github.com/WaasilaAsif/IS_IDPS) — hybrid intrusion detection & prevention: Random Forest on CICIDS2017 (97% accuracy), AbuseIPDB threat intel, automated Windows Firewall blocking, Streamlit dashboard
 - [assembly-arcade](https://github.com/WaasilaAsif/assembly-arcade) — low-level/assembly work
-- [Social-Graph-Explorer](https://github.com/WaasilaAsif/Social-Graph-Explorer) — backend lead, C++
-- [ThoughtBook Android low level app dev ](https://github.com/WaasilaAsif/Social-Graph-Explorer)
-- [BillSplit Low level smart bill splitting and money tracking](https://github.com/WaasilaAsif/BillSplit)
-- Pyelf teach a starter for elf files for beginners (Under work before submitting to Pypi)
+
+**Building & teaching**
+- [Learn-your-own-x](https://github.com/WaasilaAsif/Learn-your-own-x) — build-your-own-x style modules I write and run for GDGoC NUST
+- [RentScape](https://github.com/WaasilaAsif/RentScape) — full-stack rental platform; tech lead on auth (Supabase Auth + RLS) and PostGIS geospatial search, 20+ REST endpoints
+- [Social-Graph-Explorer](https://github.com/WaasilaAsif/Social-Graph-Explorer) — graph-based social network explorer; backend lead, C++
+- [ThoughtBook](https://github.com/WaasilaAsif/ThoughtBook) — Android book log & journal (built during my PowerSoft19 internship)
+- [BillSplit](https://github.com/WaasilaAsif/BillSplit) — Android expense splitting & money tracking (built during my PowerSoft19 internship)
+
+### Just for fun
+
+- [Spindle](https://github.com/WaasilaAsif/Spindle) — ad-free local music player, because I got tired of Spotify ads
+- [gdg-photobooth](https://github.com/WaasilaAsif/gdg-photobooth) — phone-based photobooth for GDGoC NUST orientation: countdown, four shots, branded strip, no backend, $0 ([try it](https://gdg-photobooth.vercel.app/))
+- [Dastarkhwan](https://github.com/WaasilaAsif/Dastarkhwan) — a comfort-food story told in pure CSS
+
+### Writing
+
 - [What actually happens when a for-loop runs — a GDB walkthrough](https://medium.com/@wasif.bscs24seecs/what-actually-happens-when-a-for-loop-runs-a-gdb-walkthrough-48be3a90b083)
 - [Building a cross-platform shell in C++: what fork() does that _spawnvp() can't](https://medium.com/@wasif.bscs24seecs/building-a-cross-platform-shell-in-c-what-fork-does-that-spawnvp-cant-02913b59d9c7)
-
 
 <!-- When I have a big PR Inshallah -->
 <!-- ### GitHub Stats
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=WaasilaAsif)](https://github.com/stats-organization/github-stats-extended) -->
 
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WaasilaAsif/WaasilaAsif/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github snake" src="https://raw.githubusercontent.com/WaasilaAsif/WaasilaAsif/output/github-contribution-grid-snake.svg">
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WaasilaAsif/WaasilaAsif/output/github-contribution-grid-snake-dark.svg">
+<img alt="github snake" src="https://raw.githubusercontent.com/WaasilaAsif/WaasilaAsif/output/github-contribution-grid-snake.svg">
+</picture>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer"/>
 </p>
