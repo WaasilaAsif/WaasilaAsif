@@ -25,6 +25,7 @@ about_me:
     - running Learn Your Own X for GDGoC NUST
     - writing CTF writeups
     - getting into electronics
+    - building my personal site (Astro)
   last_ctf: CyberStrike @ NaSCon '26 — 4 of my team's 8 flags (web + rev)
   reading: LOTR (series), Orbiting Jupiter (standalone), dystopian fantasy (genre)
 ```
@@ -51,9 +52,15 @@ about_me:
 
 **Systems & security**
 - [Cross-OS-Cpp-Shell](https://github.com/WaasilaAsif/Cross-OS-Cpp-Shell) — Unix-style shell in C++ with custom builtins and dual Windows/Unix process creation
+- [xv6-modifying](https://github.com/WaasilaAsif/xv6-modifying) — user-level threads in xv6 (RISC-V), OS course project
+- [risc-snake](https://github.com/WaasilaAsif/risc-snake) — Snake in hand-written RV32I assembly; swapped an O(n) body-shift for an O(1) circular buffer, ~67% fewer cycles per move, pipeline/CPI analysis in Ripes ([play the demo](https://waasilaasif.github.io/risc-snake/))
 - [pyelf-teach](https://github.com/WaasilaAsif/pyelf-teach) — teaching-first Python library for inspecting ELF binaries (WIP, heading to PyPI)
 - [IS_IDPS](https://github.com/WaasilaAsif/IS_IDPS) — hybrid intrusion detection & prevention: Random Forest on CICIDS2017 (97% accuracy), AbuseIPDB threat intel, automated Windows Firewall blocking, Streamlit dashboard
 - [assembly-arcade](https://github.com/WaasilaAsif/assembly-arcade) — low-level/assembly work
+
+**HCI & data**
+- [AdaptLens](https://github.com/WaasilaAsif/AdaptLens) — Chrome extension that predicts when a page is hard to read and adapts it (focus mode, spacing, reader view), explaining every change; logistic-regression struggle model + Thompson-sampling bandit, fully on-device
+- [landslide-dataviz](https://github.com/WaasilaAsif/landslide-dataviz) — "Landslides Beyond the Records": NASA's 11k-event catalog shows where landslides get *reported*, not where they happen (Python, Tableau, Power BI)
 
 **Building & teaching**
 - [Learn-your-own-x](https://github.com/WaasilaAsif/Learn-your-own-x) — build-your-own-x style modules I write and run for GDGoC NUST
