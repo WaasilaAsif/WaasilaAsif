@@ -7,6 +7,10 @@ CS undergrad @ NUST SEECS · Tech Lead @ GDGoC NUST — building toward systems 
 </p>
 
 <p align="center">
+📸 <b>GDGoC people:</b> <a href="https://gdg-photobooth.vercel.app/">try the photobooth</a>: four shots, a branded strip, free, right from your phone
+</p>
+
+<p align="center">
 <a href="https://www.linkedin.com/in/waasila-asif-a82459328/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" height="28" width="28" alt="linkedin"/></a>
 <a href="https://medium.com/@wasif.bscs24seecs"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" height="28" width="28" alt="medium"/></a>
 </p>
