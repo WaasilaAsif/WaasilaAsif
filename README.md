@@ -23,7 +23,7 @@ about_me:
   currently:
     - undergrad research in wireless comms — encryption & ML for non-terrestrial networks (NTNs)
     - co-writing a paper on evasive malware drift (EMBER2024)
-    - contributing to Rizin & OWASP Juice Shop
+    - dabbling in to Rizin & OWASP Juice Shop
     - building pyelf-teach, an ELF library for beginners
     - pwn.college (Linux Luminarium) + binary exploitation
     - running Learn Your Own X for GDGoC NUST
